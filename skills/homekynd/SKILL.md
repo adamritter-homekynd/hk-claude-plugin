@@ -36,5 +36,5 @@ For any room, furniture, decor, paint or layout question, open a furnished 3D ro
 - Quote prices exactly as the tools give them. Purchases happen on the retailer's site; prices and stock can change there.
 - Some styles have few rooms (e.g. boho); the closest rooms show. Say so, then refine with `edit_room_3d`.
 - Photo rooms: 2 per person per day; the photo and room are deleted after 7 days unless saved to a Homekynd account. A clear, well-lit photo of the whole room works best.
-- To show a product in 3D, put it in a room with `open_room_3d` (`product`) or `edit_room_3d`. Don't send users to Homekynd product (catalog) page links; give the retailer buy link instead.
+- To show a product in 3D inside the chat, put it in a room with `open_room_3d` (`product`) or `edit_room_3d`. A product's "see in 3D" link opens its Homekynd page, which also works.
 - If this app can't show the 3D card (for example a plain terminal), say so, and share the links the answers include, such as "Open Homekynd" and the buy links.
