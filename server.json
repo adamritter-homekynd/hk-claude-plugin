@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adamritter-homekynd/homekynd",
+  "title": "Homekynd",
+  "description": "See real furnished rooms in interactive 3D, swap pieces, and shop every item from US retailers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://homekynd.com",
+  "repository": {
+    "url": "https://github.com/adamritter-homekynd/hk-claude-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.homekynd.com/mcp"
+    }
+  ]
+}
