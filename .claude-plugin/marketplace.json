@@ -1,0 +1,17 @@
+{
+  "name": "homekynd",
+  "owner": {
+    "name": "Homekynd Holdings, Inc.",
+    "email": "support@homekynd.com"
+  },
+  "metadata": {
+    "description": "Homekynd's Claude Code plugin, for local install and testing only."
+  },
+  "plugins": [
+    {
+      "name": "homekynd",
+      "source": "./",
+      "description": "Furnished 3D rooms with real, shoppable furniture, plus a skill for using them well."
+    }
+  ]
+}

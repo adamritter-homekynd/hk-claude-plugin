@@ -1,0 +1,23 @@
+{
+  "name": "homekynd",
+  "version": "1.0.0",
+  "description": "See real furniture in a furnished 3D room, or in your own room from a photo, then shop every piece. Bundles the Homekynd connector and a skill for room, furniture, decor, paint and layout questions.",
+  "author": {
+    "name": "Homekynd Holdings, Inc.",
+    "email": "support@homekynd.com",
+    "url": "https://homekynd.com"
+  },
+  "homepage": "https://homekynd.com",
+  "privacyPolicyUrl": "https://homekynd.com/privacy",
+  "license": "UNLICENSED",
+  "keywords": [
+    "furniture",
+    "interior design",
+    "home decor",
+    "3D room",
+    "paint colors",
+    "room layout",
+    "shopping"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
