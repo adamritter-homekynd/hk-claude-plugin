@@ -1,0 +1,47 @@
+name: Publish Homekynd registry listing (one-time)
+
+on:
+  push:
+    branches: [atlas/mcp-registry-publication-20261226]
+    paths: ['.github/workflows/atlas-publish-mcp-registry.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  publish-existing-manifest:
+    if: github.repository == 'adamritter-homekynd/hk-claude-plugin'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.28
+    steps:
+      - name: Read only the existing public manifest at the reviewed commit
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --output server.json 'https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/d2a0a89a03e5410243756309dcaa3b5df4af3d7d/server.json'
+          test "$(git hash-object server.json)" = '5c2055dcfebd94093f0676b183026ee02a8ac5f6'
+          jq -e '.name == "io.github.adamritter-homekynd/homekynd" and .version == "1.0.0" and .remotes[0].url == "https://mcp.homekynd.com/mcp"' server.json >/dev/null
+
+      - name: Install publisher signature verifier
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6
+
+      - name: Verify official pinned publisher release
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob --bundle "$archive.sigstore.json" --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" --certificate-oidc-issuer "https://token.actions.githubusercontent.com" "$archive"
+          tar xzf "$archive" mcp-publisher
+          ./mcp-publisher validate server.json
+
+      - name: Authenticate with owner repository OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish only the reviewed registry manifest
+        run: ./mcp-publisher publish server.json
