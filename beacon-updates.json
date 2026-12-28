@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "service_id": "io.github.adamritter-homekynd/homekynd",
+  "version": 1,
+  "first_retained_sequence": 1,
+  "latest_sequence": 1,
+  "snapshot_url": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/beacon.json",
+  "updates": [
+    {
+      "sequence": 1,
+      "update_id": "beacon-capabilities-v1",
+      "type": "capability_manifest.initialized",
+      "version": 1,
+      "release_date": "2026-12-28",
+      "summary": "Public capability-only Beacon and MCP integration guide introduced. Product search continues through the existing MCP endpoint. No bulk catalog or subscription feed is published.",
+      "link": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/beacon.json"
+    }
+  ],
+  "refresh": {
+    "automated_daily_refresh": false,
+    "mode": "manual_release"
+  }
+}
