@@ -38,3 +38,11 @@ Paint the walls sage green and try a light stone floor.
 What does everything in this room cost, and where can I buy it?
 
 Directory files: server.json (official MCP Registry, name io.github.adamritter-homekynd/homekynd) and glama.json (Glama).
+
+## AI agent discovery
+
+- [Homekynd for AI agents](https://homekynd.com/ai-agents): public capability and integration overview.
+- [llms.txt](llms.txt): concise reference for assistants and crawlers.
+- [Agent capabilities JSON](agent-capabilities.json): machine-readable integration metadata (not an A2A Agent Card).
+
+Connect to the remote MCP endpoint above and use `tools/list` to discover the actual supported tool schemas. Tool availability depends on the client. Only share a personal room photo with the user's permission; retailer prices and availability can change.
