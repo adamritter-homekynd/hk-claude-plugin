@@ -19,3 +19,7 @@ Discover furnished rooms and real furniture, explore supported interactive room 
 - [Privacy](https://homekynd.com/privacy)
 - [Terms](https://homekynd.com/terms)
 - Support: support@homekynd.com
+
+## Beacon
+- [Capability Beacon](https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/beacon.json): machine-readable entry point.
+- [Beacon updates](https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/beacon-updates.json): versioned capability changes; manual publication initially. Live product retrieval remains via MCP. No bulk catalog feed is published.

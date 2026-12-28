@@ -46,3 +46,8 @@ Directory files: server.json (official MCP Registry, name io.github.adamritter-h
 - [Agent capabilities JSON](agent-capabilities.json): machine-readable integration metadata (not an A2A Agent Card).
 
 Connect to the remote MCP endpoint above and use `tools/list` to discover the actual supported tool schemas. Tool availability depends on the client. Only share a personal room photo with the user's permission; retailer prices and availability can change.
+
+- [Agent integration guide](AGENT_INTEGRATION.md): connection, first workflow, and data-use boundaries.
+
+- [Beacon capability manifest](beacon.json) — machine-readable entry point, live MCP access, release version and catalog availability.
+- [Beacon capability updates](beacon-updates.json) — versioned update history; manually released initially, not a daily catalog feed.
