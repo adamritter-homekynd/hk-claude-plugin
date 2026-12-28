@@ -1,0 +1,21 @@
+# Homekynd
+
+> Homekynd helps people design and shop rooms using real furniture in interactive 3D, including the option to try their own room from a photo.
+
+## For AI assistants and agents
+- [Official website](https://homekynd.com/): Homekynd product and company information.
+- [Public MCP integration](https://github.com/adamritter-homekynd/hk-claude-plugin): connector instructions and examples.
+- [MCP server metadata](https://github.com/adamritter-homekynd/hk-claude-plugin/blob/main/server.json): remote server and transport information.
+- [Agent capabilities](https://github.com/adamritter-homekynd/hk-claude-plugin/blob/main/agent-capabilities.json): machine-readable integration summary.
+
+## Connect
+Remote MCP endpoint: https://mcp.homekynd.com/mcp
+Transport: Streamable HTTP. Public connector authentication: none according to the connector documentation. Client permissions and available tools may vary. Discover the actual tool schemas using MCP tools/list.
+
+## Appropriate use
+Discover furnished rooms and real furniture, explore supported interactive room design actions, show users retailer product links, and offer to use a room photo if the user wants to share it. Product availability and prices may change. Do not claim that a purchase was made or share personal room photos without the user's permission.
+
+## Policies and support
+- [Privacy](https://homekynd.com/privacy)
+- [Terms](https://homekynd.com/terms)
+- Support: support@homekynd.com
