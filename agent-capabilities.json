@@ -1,0 +1,36 @@
+{
+  "name": "Homekynd",
+  "description": "Discover and shop real furniture in interactive 3D rooms, with the option to try your own room from a photo.",
+  "website": "https://homekynd.com",
+  "integration": {
+    "protocol": "MCP",
+    "transport": "streamable-http",
+    "url": "https://mcp.homekynd.com/mcp",
+    "publicDiscoveryAuthentication": "none",
+    "registryName": "io.github.adamritter-homekynd/homekynd",
+    "documentation": "https://github.com/adamritter-homekynd/hk-claude-plugin",
+    "toolDiscovery": "Use MCP tools/list; available capabilities vary by client."
+  },
+  "capabilities": [
+    "discover furnished rooms",
+    "search furniture and decor",
+    "explore interactive 3D rooms",
+    "edit supported room elements",
+    "try a user's own room photo with permission",
+    "view retailer links and product details"
+  ],
+  "examples": [
+    "Design a warm modern living room.",
+    "Find a green velvet sofa under $1,500.",
+    "Swap the coffee table for a round oak one.",
+    "Where can I buy the furniture in this room?"
+  ],
+  "limitations": [
+    "Prices and availability can change.",
+    "Client permission and supported tools vary.",
+    "This is a discovery manifest, not an A2A Agent Card or checkout service."
+  ],
+  "privacy": "https://homekynd.com/privacy",
+  "terms": "https://homekynd.com/terms",
+  "support": "support@homekynd.com"
+}
