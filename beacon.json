@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "service_id": "io.github.adamritter-homekynd/homekynd",
+  "name": "Homekynd",
+  "description": "Discover and shop real furniture in interactive 3D rooms, with the option to try your own room from a photo.",
+  "website": "https://homekynd.com",
+  "version": 1,
+  "release_date": "2026-12-28",
+  "integration": {
+    "protocol": "MCP",
+    "transport": "streamable-http",
+    "url": "https://mcp.homekynd.com/mcp",
+    "publicDiscoveryAuthentication": "none",
+    "registryName": "io.github.adamritter-homekynd/homekynd",
+    "documentation": "https://github.com/adamritter-homekynd/hk-claude-plugin",
+    "toolDiscovery": "Use MCP tools/list; available capabilities vary by client."
+  },
+  "capabilities": [
+    "discover furnished rooms",
+    "search furniture and decor",
+    "explore interactive 3D rooms",
+    "edit supported room elements",
+    "try a user's own room photo with permission",
+    "view retailer links and product details"
+  ],
+  "examples": [
+    "Design a warm modern living room.",
+    "Find a green velvet sofa under $1,500.",
+    "Swap the coffee table for a round oak one.",
+    "Where can I buy the furniture in this room?"
+  ],
+  "links": {
+    "self": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/beacon.json",
+    "updates": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/beacon-updates.json",
+    "agent_capabilities": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/agent-capabilities.json",
+    "mcp_server_metadata": "https://raw.githubusercontent.com/adamritter-homekynd/hk-claude-plugin/main/server.json",
+    "integration_guide": "https://github.com/adamritter-homekynd/hk-claude-plugin/blob/main/AGENT_INTEGRATION.md",
+    "privacy": "https://homekynd.com/privacy",
+    "terms": "https://homekynd.com/terms",
+    "support": "mailto:support@homekynd.com"
+  },
+  "catalog": {
+    "live_query": "Use MCP tools/list and the advertised product and room search tools for authorized queries.",
+    "bulk_feed_status": "not_published",
+    "products_url": null,
+    "coverage_count": null
+  },
+  "refresh": {
+    "mode": "manual_release",
+    "automated_daily_refresh": false,
+    "updates_format": "ordered versioned JSON snapshot; poll and compare sequence",
+    "suggested_check_interval_seconds": 86400
+  },
+  "limitations": [
+    "Prices and availability can change.",
+    "Client permission and supported tools vary.",
+    "This is a discovery manifest, not an A2A Agent Card or checkout service.",
+    "Live query results may be incomplete and must not be republished or used beyond applicable permissions.",
+    "This is the capabilities-only launch; no bulk catalog data, partner subscription, or automatic daily review is asserted."
+  ]
+}
